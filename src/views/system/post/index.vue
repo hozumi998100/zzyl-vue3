@@ -148,7 +148,7 @@
 import { listPost, addPost, delPost, getPost, updatePost } from "@/api/system/post"
 
 const { proxy } = getCurrentInstance()
-const { sys_normal_disable } = useDict("sys_normal_disable")
+const { sys_normal_disable } = proxy.useDict("sys_normal_disable")
 
 const postList = ref([])
 const open = ref(false)
@@ -249,13 +249,13 @@ function submitForm() {
   proxy.$refs["postRef"].validate(valid => {
     if (valid) {
       if (form.value.postId != undefined) {
-        updatePost(form.value).then(() => {
+        updatePost(form.value).then(response => {
           proxy.$modal.msgSuccess("修改成功")
           open.value = false
           getList()
         })
       } else {
-        addPost(form.value).then(() => {
+        addPost(form.value).then(response => {
           proxy.$modal.msgSuccess("新增成功")
           open.value = false
           getList()

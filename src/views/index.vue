@@ -4,7 +4,7 @@
       <el-col :sm="24" :lg="12" style="padding-left: 20px">
         <h2>若依后台管理框架</h2>
         <p>
-          一直想做一款后台管理系统，看了很多优秀的开源项目但是发现没有合适自己的。于是利用空闲休息时间开始自己写一套后台系统。如此有了若依管理系统，她可以用于所有的Web应用程序，如网站管理后台，网站会员中心，CMS，CRM，OA等等，当然，您也可以对她进行深度定制，以做出更强系统。所有前端后台代码封装过后十分精简易上手，出错概率低。同时支持移动客户端访问。系统会陆续更新一些实用功能。
+          一直想做一款后台管理系统，看了很多优秀的开源项目但是发现没有合适自己的。于是利用空闲休息时间开始自己写一套后台系统。如此有了中州养老，她可以用于所有的Web应用程序，如网站管理后台，网站会员中心，CMS，CRM，OA等等，当然，您也可以对她进行深度定制，以做出更强系统。所有前端后台代码封装过后十分精简易上手，出错概率低。同时支持移动客户端访问。系统会陆续更新一些实用功能。
         </p>
         <p>
           <b>当前版本:</b> <span>v{{ version }}</span>
@@ -51,9 +51,9 @@
           <el-col :span="6">
             <h4>前端技术</h4>
             <ul>
-              <li>Vue 3</li>
-              <li>Pinia</li>
-              <li>Element Plus</li>
+              <li>Vue</li>
+              <li>Vuex</li>
+              <li>Element-ui</li>
               <li>Axios</li>
               <li>Sass</li>
               <li>Quill</li>
@@ -74,30 +74,29 @@
           </template>
           <div class="body">
             <p>
-              <el-icon><Promotion /></el-icon> 官网：<el-link
+              <i class="el-icon-s-promotion"></i> 官网：<el-link
                 href="http://www.ruoyi.vip"
                 target="_blank"
                 >http://www.ruoyi.vip</el-link
               >
             </p>
             <p>
-              <el-icon><UserFilled /></el-icon> QQ群：<s> 满937441 </s> <s> 满887144332 </s>
+              <i class="el-icon-user-solid"></i> QQ群：<s> 满937441 </s> <s> 满887144332 </s>
               <s> 满180251782 </s> <s> 满104180207 </s> <s> 满186866453 </s> <s> 满201396349 </s>
               <s> 满101456076 </s> <s> 满101539465 </s> <s> 满264312783 </s> <s> 满167385320 </s> 
               <s> 满104748341 </s> <s> 满160110482 </s> <s> 满170801498 </s> <s> 满108482800 </s> 
               <s> 满101046199 </s> <s> 满136919097 </s> <s> 满143961921 </s> <s> 满174951577 </s> 
               <s> 满161281055 </s> <s> 满138988063 </s> <s> 满151450850 </s> <s> 满224622315 </s>
-              <s> 满287842588 </s> <s> 满187944233 </s> <s> 满228578329 </s> <s> 满191164766 </s>
-              <s> 满174569686 </s> <s> 满127358632 </s> <a href="http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=EQz10zmHf6ga7Zv2U5kWNrpkBlnknJE-&authKey=65C4sdiKSSyJFEtartvUfLEHQiPYoysBoVkNuLP1AxpKdV4nQR%2FEvobGCI9jvDpQ&noverify=0&group_code=113071109" target="_blank">113071109</a>
+              <s> 满287842588 </s> <s> 满187944233 </s> <a href="http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=G6r5KGCaa3pqdbUSXNIgYloyb8e0_L0D&authKey=4w8tF1eGW7%2FedWn%2FHAypQksdrML%2BDHolQSx7094Agm7Luakj9EbfPnSTxSi2T1LQ&noverify=0&group_code=228578329" target="_blank">228578329</a>
             </p>
             <p>
-              <el-icon><ChatDotRound /></el-icon> 微信：<a
+              <i class="el-icon-chat-dot-round"></i> 微信：<a
                 href="javascript:;"
                 >/ *若依</a
               >
             </p>
             <p>
-              <el-icon><Money /></el-icon> 支付宝：<a
+              <i class="el-icon-money"></i> 支付宝：<a
                 href="javascript:;"
                 class="支付宝信息"
                 >/ *若依</a
@@ -114,154 +113,6 @@
             </div>
           </template>
           <el-collapse accordion>
-            <el-collapse-item title="v3.9.3 - 2026-12-11">
-              <ol>
-                <li>支持多sheet导出</li>
-                <li>删除用户头像校验地址</li>
-                <li>禁止html后缀文件上传</li>
-                <li>新增代码生成详情页功能</li>
-                <li>新增数据库异常全局提示</li>
-                <li>通知公告新增阅读用户列表</li>
-                <li>用户密码支持自定义配置规则</li>
-                <li>数据权限注解支持自定义字段名</li>
-                <li>校验字典数据在同类型内是否唯一</li>
-                <li>限制修改菜单不能为自己或自己的子菜单</li>
-                <li>角色权限字符与菜单权限标识增加格式校验</li>
-                <li>升级jjwt到版本0.13.0</li>
-                <li>升级poi到最新版本6.0.0</li>
-                <li>升级yauaa到最新版本8.3.0</li>
-                <li>升级oshi到最新版本7.7.3</li>
-                <li>升级fastjson到最新版2.0.66</li>
-                <li>升级velocity到最新版本2.4.1</li>
-                <li>升级pagehelper到最新版4.1.1</li>
-                <li>升级springdoc到最新版本3.2.0</li>
-                <li>升级commons.io到最新版本2.22.0</li>
-                <li>升级spring-boot到最新版本4.1.2</li>
-                <li>移除创建表功能</li>
-                <li>优化数据权限检查范围</li>
-                <li>优化字典注解验证提示</li>
-                <li>优化后端自定义xss校验注解实现</li>
-                <li>优化代码生成同步操作column_type没更新问题</li>
-                <li>角色权限变更后刷新所有持有该角色的在线用户权限</li>
-                <li>代码生成支持表单布局选项</li>
-                <li>支持表格列显隐状态记忆</li>
-                <li>新增树分割组件TreePanel</li>
-                <li>新增标签页样式chrome风格</li>
-                <li>代码生成修改拖拽时显示手指样式</li>
-                <li>用户列表新增抽屉效果详细信息</li>
-                <li>新增Excel导入组件ExcelImportDialog</li>
-                <li>优化登录页暗黑模式下样式</li>
-                <li>升级Vue2.x/3.x/TypeScript版本前端依赖到最新</li>
-                <li>其他细节优化</li>
-              </ol>
-            </el-collapse-item>
-            <el-collapse-item title="v3.9.2 - 2026-03-26">
-              <ol>
-                <li>新增锁定屏幕功能</li>
-                <li>首页新增通知公告消息提醒</li>
-                <li>添加持久化标签页开关功能</li>
-                <li>菜单搜索支持文本高亮&数量提示</li>
-                <li>添加菜单路由地址和名称的校验规则</li>
-                <li>字典类型列表新增抽屉效果详细信息</li>
-                <li>升级axios到最新版本0.30.3</li>
-                <li>使用SpringDoc代替Swagger</li>
-                <li>升级spring-boot到最新版本4.0.3</li>
-                <li>升级yauaa到最新版本8.1.0</li>
-                <li>升级oshi到最新版本6.10.0</li>
-                <li>升级druid到最新版本1.2.28</li>
-                <li>升级fastjson到最新版2.0.61</li>
-                <li>升级pagehelper到最新版2.1.1</li>
-                <li>优化操作日志详细页面</li>
-                <li>更新在线IP地址查询url</li>
-                <li>部门管理支持批量保存排序</li>
-                <li>菜单管理支持批量保存排序</li>
-                <li>菜单管理列表新增类型显示</li>
-                <li>代码生成模板支持TypeScript版本</li>
-                <li>优化菜单主题风格显示</li>
-                <li>优化topbar顶部菜单样式</li>
-                <li>优化点击任务名称查看详细</li>
-                <li>优化字典类型属性提醒说明</li>
-                <li>优化防重提交间隔时间可自定义</li>
-                <li>优化页签功能&支持全屏按钮操作</li>
-                <li>优化RightToolbar搜索栏切换动画</li>
-                <li>修复Excel自定义格式样式污染问题</li>
-                <li>优化isAdmin方法统一到SecurityUtils</li>
-                <li>优化定时任务详情页展示&补充执行时间字段</li>
-                <li>其他细节优化</li>
-              </ol>
-            </el-collapse-item>
-            <el-collapse-item title="v3.9.1 - 2025-12-18">
-              <ol>
-                <li>支持防盗链功能</li>
-                <li>菜单导航设置支持纯顶部</li>
-                <li>使用yauaa代替bitwalker</li>
-                <li>用户头像更换后移除旧头像文件</li>
-                <li>支持Excel导出对象的多个子列表</li>
-                <li>升级oshi到最新版本6.9.1</li>
-                <li>升级druid到最新版本1.2.27</li>
-                <li>升级fastjson到最新版2.0.60</li>
-                <li>升级spring-security到5.7.14</li>
-                <li>升级tomcat到最新版本9.0.112</li>
-                <li>升级commons.io到最新版本2.21.0</li>
-                <li>用户导入添加验证提示</li>
-                <li>显示列信息支持对象格式</li>
-                <li>忽略用户密码字段的JSON序列化</li>
-                <li>网页标题设置新增SET_TITLE方法</li>
-                <li>自动识别json对象白名单配置范围缩小</li>
-                <li>登录/注册页面底部版权信息修改为读取配置</li>
-                <li>修复用户归属部门无法修改为空问题</li>
-                <li>修复固定头部时出现的导航栏偏移问题</li>
-                <li>修复v3时间控件between选择后清空报错问题</li>
-                <li>修复comboReadDict属性下多个sheet出现的报错</li>
-                <li>修复表单构建移除所有控件后切换路由回来空白问题</li>
-                <li>优化布局设置显示</li>
-                <li>优化字典组件值宽松匹配</li>
-                <li>优化获取字典类型值的方法</li>
-                <li>优化生成代码下载的zip文件名</li>
-                <li>优化日志记录参数拼装提升效率</li>
-                <li>优化导入文件检查标题行不能为空</li>
-                <li>优化表单构建关闭页签销毁复制插件</li>
-                <li>优化Excel统计行数值的单元格样式显示</li>
-                <li>优化数据权限控制逻辑，放开permission限制</li>
-                <li>其他细节优化</li>
-              </ol>
-            </el-collapse-item>
-            <el-collapse-item title="v3.9.0 - 2025-05-28">
-              <ol>
-                <li>优化菜单搜索查询页</li>
-                <li>导航栏显示昵称&设置</li>
-                <li>菜单管理新增路由名称</li>
-                <li>添加底部版权信息&开关</li>
-                <li>分配角色禁用不允许勾选</li>
-                <li>Excel导入导出支持多图片</li>
-                <li>添加页签图标显示开关功能</li>
-                <li>上传组件新增拖动排序属性</li>
-                <li>显隐列组件支持全选/全不选</li>
-                <li>初始密码支持自定义修改策略</li>
-                <li>账号密码支持自定义更新周期</li>
-                <li>代码生成列表支持按时间排序</li>
-                <li>支持富文本复制粘贴图片上传至url</li>
-                <li>支持文件&图片组件自定义地址&参数</li>
-                <li>升级tomcat到最新版本9.0.105</li>
-                <li>升级oshi到最新版本6.8.1</li>
-                <li>升级fastjson到最新版2.0.57</li>
-                <li>升级commons.io到最新版本2.19.0</li>
-                <li>package.json移除runjs依赖</li>
-                <li>package.json移除eslint依赖</li>
-                <li>package.json移除vue-meta依赖</li>
-                <li>修复代码生成主子表校验必填失效问题</li>
-                <li>优化前端树结构性能问题</li>
-                <li>优化前端处理路由函数代码</li>
-                <li>优化文件上传组件新增类型</li>
-                <li>优化顶部菜单搜索栏为多层级显示</li>
-                <li>优化文件&图片上传组件新增disabled属性</li>
-                <li>优化空指针异常时无法获取错误信息问题</li>
-                <li>优化定时任务字符包含多个括号导致数据错误</li>
-                <li>优化登录&注册页表头使用VUE_APP_TITLE配置值</li>
-                <li>优化导出Excel日期格式双击离开后与设定的格式不一致问题</li>
-                <li>其他细节优化</li>
-              </ol>
-            </el-collapse-item>
             <el-collapse-item title="v3.8.9 - 2024-12-30">
               <ol>
                 <li>用户管理支持分栏拖动</li>
@@ -1171,7 +1022,7 @@
 </template>
 
 <script setup name="Index">
-const version = ref('3.9.3')
+const version = ref('3.8.9')
 
 function goTarget(url) {
   window.open(url, '__blank')

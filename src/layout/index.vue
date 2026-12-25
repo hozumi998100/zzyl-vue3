@@ -1,5 +1,5 @@
 <template>
-  <div :class="classObj" class="app-wrapper" :style="{ '--current-color': theme, '--current-color-light': theme + '1a', '--current-color-dark-bg': theme + '33' }">
+  <div :class="classObj" class="app-wrapper" :style="{ '--current-color': theme }">
     <div v-if="device === 'mobile' && sidebar.opened" class="drawer-bg" @click="handleClickOutside"/>
     <sidebar v-if="!sidebar.hide" class="sidebar-container" />
     <div :class="{ hasTagsView: needTagsView, sidebarHide: sidebar.hide }" class="main-container">
@@ -22,6 +22,7 @@ import useSettingsStore from '@/store/modules/settings'
 
 const settingsStore = useSettingsStore()
 const theme = computed(() => settingsStore.theme)
+const sideTheme = computed(() => settingsStore.sideTheme)
 const sidebar = computed(() => useAppStore().sidebar)
 const device = computed(() => useAppStore().device)
 const needTagsView = computed(() => settingsStore.tagsView)
@@ -63,11 +64,11 @@ function setLayout() {
 </script>
 
 <style lang="scss" scoped>
-@use "@/assets/styles/mixin.scss" as mix;
-@use "@/assets/styles/variables.module.scss" as vars;
+  @import "@/assets/styles/mixin.scss";
+  @import "@/assets/styles/variables.module.scss";
 
 .app-wrapper {
-  @include mix.clearfix;
+  @include clearfix;
   position: relative;
   height: 100%;
   width: 100%;
@@ -76,11 +77,6 @@ function setLayout() {
     position: fixed;
     top: 0;
   }
-}
-
-.main-container:has(.fixed-header) {
-  height: 100vh;
-  overflow: hidden;
 }
 
 .drawer-bg {
@@ -98,7 +94,7 @@ function setLayout() {
   top: 0;
   right: 0;
   z-index: 9;
-  width: calc(100% - #{vars.$base-sidebar-width});
+  width: calc(100% - #{$base-sidebar-width});
   transition: width 0.28s;
 }
 
